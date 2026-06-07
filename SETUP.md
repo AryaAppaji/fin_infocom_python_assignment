@@ -67,6 +67,13 @@ python manage.py <command>
 ```
 
 After that run the following commands to setup tables
+
 ```bash
 uv run manage.py migrate
+```
+
+And then run the server using
+
+```bash
+uv run manage.py runserver
 ```
