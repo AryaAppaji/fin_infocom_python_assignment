@@ -66,4 +66,7 @@ instead of
 python manage.py <command>
 ```
 
-And you are good to go.
+After that run the following commands to setup tables
+```bash
+uv run manage.py migrate
+```
