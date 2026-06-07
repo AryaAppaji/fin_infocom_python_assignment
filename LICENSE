@@ -23,4 +23,4 @@ THE SOFTWARE.
 ---
 
 Acknowledgment:
-Some parts of this project are inspired by the [HackSoft Styleguide Example](https://github.com/HackSoftware/Django-Styleguide-Example), which is licensed under the MIT License.
+The project is generated using [drf-api-kickstart](https://github.com/AryaAppaji/drf-api-kickstart) repository by [AryaAppaji](https://github.com/AryaAppaji)

@@ -1,6 +1,6 @@
 ## Prerequisites.
 
-To use this template you should have `Python 3.13` installed on your system and `uv` package to be installed. To install uv run the following command:
+To use this project you should have `Python 3.13` installed on your system and `uv` package to be installed. To install uv run the following command:
 
 ```bash
 pip install uv

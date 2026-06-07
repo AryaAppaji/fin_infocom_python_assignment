@@ -22,6 +22,7 @@ from drf_spectacular.views import (
     SpectacularSwaggerView,
 )
 from rest_framework.routers import DefaultRouter
+from firstapp.views.orders_view import get_orders
 
 router = DefaultRouter()
 # You can register the routes in the below example way.
@@ -29,7 +30,6 @@ router = DefaultRouter()
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("sonar/", include("django_sonar.urls")),
     path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
     path(
         "api/docs/",
@@ -37,4 +37,5 @@ urlpatterns = [
         name="docs",
     ),
     path("api/", include(router.urls)),
+    path("api/orders/", get_orders, name="get_orders"),
 ]

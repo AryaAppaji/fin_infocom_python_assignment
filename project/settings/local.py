@@ -5,7 +5,7 @@ import os
 
 env = environ.Env()
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
-environ.Env.read_env(os.path.join(BASE_DIR, ".env"))
+environ.Env.read_env(BASE_DIR / ".env")
 
 TIME_ZONE = env.str("TIME_ZONE", "Asia/Kolkata")
 SECRET_KEY = env.str("DJANGO_SECRET_KEY", get_random_secret_key())
@@ -14,13 +14,9 @@ DEBUG = env.bool("DJANGO_DEBUG", True)
 INSTALLED_APPS += [
     "rest_framework",
     "rest_framework.authtoken",
-    "django_sonar",
     "drf_spectacular",
     "custom_commands",
-]
-
-MIDDLEWARE += [
-    "django_sonar.middlewares.requests.RequestsMiddleware",
+    'firstapp',
 ]
 
 DATABASES = {
@@ -83,12 +79,4 @@ SPECTACULAR_SETTINGS = {
     "DESCRIPTION": "Your Project Description",
     "VERSION": "1.0.0",
     "SCHEMA_PATH_PREFIX": "/api/",
-}
-
-DJANGO_SONAR = {
-    "excludes": [
-        "/sonar/",
-        "/admin/",
-        "/__reload__/",
-    ],
 }

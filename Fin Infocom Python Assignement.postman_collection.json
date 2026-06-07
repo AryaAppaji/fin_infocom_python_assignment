@@ -1,0 +1,19 @@
+{
+  "info": {
+    "_postman_id": "e564897a-ee9b-4df9-8e4e-d7b9d31d43b0",
+    "name": "Fin Infocom Python Assignement",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "27806188",
+    "_collection_link": "https://go.postman.co/collection/27806188-e564897a-ee9b-4df9-8e4e-d7b9d31d43b0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get Orders",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
